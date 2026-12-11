@@ -1,0 +1,79 @@
+{
+  "id": "eng/irregular-verbs2-write",
+  "subject": "eng",
+  "title": "Irregular verbs: пишу слова",
+  "set": "Unit 3",
+  "levels": ["Пропущені літери", "Збираю з літер", "Друкую"],
+  "exercises": [
+    {
+      "id": "w-wrote",
+      "type": "spell",
+      "word": "wrote",
+      "prompt": "write → у минулому",
+      "hint": "На початку є німа літера, як у write, а голосна змінюється."
+    },
+    {
+      "id": "w-swam",
+      "type": "spell",
+      "word": "swam",
+      "prompt": "swim → у минулому",
+      "hint": "Голосна в середині змінюється."
+    },
+    {
+      "id": "w-saw",
+      "type": "spell",
+      "word": "saw",
+      "prompt": "see → у минулому",
+      "hint": "Три літери, остання — w."
+    },
+    {
+      "id": "w-felt",
+      "type": "spell",
+      "word": "felt",
+      "prompt": "feel → у минулому",
+      "hint": "Скільки e лишається в минулому?"
+    },
+    {
+      "id": "w-said",
+      "type": "spell",
+      "word": "said",
+      "prompt": "say → у минулому",
+      "hint": "Читається [сед], а пишеться з двома голосними."
+    },
+    {
+      "id": "w-thought",
+      "type": "spell",
+      "word": "thought",
+      "prompt": "think → у минулому",
+      "hint": "Початок як у think — th, у кінці t. Посередині є літери, які не вимовляємо."
+    },
+    {
+      "id": "w-came",
+      "type": "spell",
+      "word": "came",
+      "prompt": "come → у минулому",
+      "hint": "Кінцева німа літера лишається, змінюється перша голосна."
+    },
+    {
+      "id": "w-could",
+      "type": "spell",
+      "word": "could",
+      "prompt": "can → у минулому",
+      "hint": "Читається [куд], але в слові є німа літера — як у would і should."
+    },
+    {
+      "id": "w-were",
+      "type": "spell",
+      "word": "were",
+      "prompt": "are → у минулому",
+      "hint": "Чотири літери, дві з них однакові."
+    },
+    {
+      "id": "w-was",
+      "type": "spell",
+      "word": "was",
+      "prompt": "is → у минулому",
+      "hint": "Читається [воз], а пишеться не так, як чуємо."
+    }
+  ]
+}

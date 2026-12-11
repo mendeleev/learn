@@ -1,0 +1,101 @@
+{
+  "id": "math/time-convert",
+  "subject": "math",
+  "title": "Час: переведи одиниці",
+  "shortTitle": "Переведи час",
+  "group": "units",
+  "order": 1,
+  "levels": ["В одну одиницю", "Складене", "Розклади", "Доба й тиждень"],
+  "exercises": [
+    {
+      "id": "min-s",
+      "level": 1,
+      "type": "units",
+      "quantity": "time",
+      "units": ["хв", "с"],
+      "kinds": ["down", "up"],
+      "max": 10
+    },
+    {
+      "id": "h-min",
+      "level": 1,
+      "type": "units",
+      "quantity": "time",
+      "units": ["год", "хв"],
+      "kinds": ["down", "up"],
+      "max": 10
+    },
+    {
+      "id": "min-s-compose",
+      "level": 2,
+      "type": "units",
+      "quantity": "time",
+      "units": ["хв", "с"],
+      "kinds": ["compose"],
+      "max": 3
+    },
+    {
+      "id": "h-min-compose",
+      "level": 2,
+      "type": "units",
+      "quantity": "time",
+      "units": ["год", "хв"],
+      "kinds": ["compose"],
+      "max": 3
+    },
+    {
+      "id": "min-s-split",
+      "level": 3,
+      "type": "units",
+      "quantity": "time",
+      "units": ["хв", "с"],
+      "kinds": ["split"],
+      "max": 3
+    },
+    {
+      "id": "h-min-split",
+      "level": 3,
+      "type": "units",
+      "quantity": "time",
+      "units": ["год", "хв"],
+      "kinds": ["split"],
+      "max": 3
+    },
+    {
+      "id": "d-h",
+      "level": 4,
+      "type": "units",
+      "quantity": "time",
+      "units": ["доба", "год"],
+      "kinds": ["down", "up"],
+      "max": 5
+    },
+    {
+      "id": "d-h-compose",
+      "level": 4,
+      "type": "units",
+      "quantity": "time",
+      "units": ["доба", "год"],
+      "kinds": ["compose"],
+      "max": 2
+    },
+    {
+      "id": "w-d",
+      "level": 4,
+      "type": "units",
+      "quantity": "time",
+      "units": ["тиж.", "доба"],
+      "kinds": ["down", "up"],
+      "max": 4
+    },
+    {
+      "id": "w-d-compose",
+      "level": 4,
+      "type": "units",
+      "quantity": "time",
+      "units": ["тиж.", "доба"],
+      "kinds": ["compose"],
+      "max": 2
+    }
+  ]
+}
