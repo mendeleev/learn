@@ -1,0 +1,113 @@
+{
+  "id": "math/expressions",
+  "subject": "math",
+  "title": "Вирази з кількома діями",
+  "shortTitle": "Вирази",
+  "group": "eq",
+  "order": 3,
+  "levels": ["Дві дії без дужок", "З дужками", "4–5 дій"],
+  "exercises": [
+    {
+      "id": "x-1",
+      "type": "expression",
+      "q": "48 + 6 × 7"
+    },
+    {
+      "id": "x-2",
+      "type": "expression",
+      "q": "96 − 56 : 8"
+    },
+    {
+      "id": "x-3",
+      "type": "expression",
+      "q": "35 : 7 + 28"
+    },
+    {
+      "id": "x-4",
+      "type": "expression",
+      "q": "9 × 8 − 45"
+    },
+    {
+      "id": "x-5",
+      "type": "expression",
+      "q": "9 × 7 + 28"
+    },
+    {
+      "id": "x-6",
+      "type": "expression",
+      "q": "840 : 4 − 60"
+    },
+    {
+      "id": "x-7",
+      "type": "expression",
+      "q": "(96 − 48) : 6 + 15",
+      "level": 2
+    },
+    {
+      "id": "x-8",
+      "type": "expression",
+      "q": "(350 + 150) : 5",
+      "level": 2
+    },
+    {
+      "id": "x-9",
+      "type": "expression",
+      "q": "4 × (125 − 38)",
+      "level": 2
+    },
+    {
+      "id": "x-10",
+      "type": "expression",
+      "q": "(720 − 480) : 8",
+      "level": 2
+    },
+    {
+      "id": "x-11",
+      "type": "expression",
+      "q": "900 − (245 + 378)",
+      "level": 2
+    },
+    {
+      "id": "x-12",
+      "type": "expression",
+      "q": "(63 + 81) : 9 × 4",
+      "level": 2
+    },
+    {
+      "id": "x-13",
+      "type": "expression",
+      "q": "558 : 3 + (57 × 9 − 407) × 7",
+      "level": 3
+    },
+    {
+      "id": "x-14",
+      "type": "expression",
+      "q": "(816 − 394) × 3 + 125 : 5",
+      "level": 3
+    },
+    {
+      "id": "x-15",
+      "type": "expression",
+      "q": "1000 − (64 × 5 + 216 : 4)",
+      "level": 3
+    },
+    {
+      "id": "x-16",
+      "type": "expression",
+      "q": "(735 + 265) : 8 − 36 : 4",
+      "level": 3
+    },
+    {
+      "id": "x-17",
+      "type": "expression",
+      "q": "480 : (56 − 48) + 19 × 6",
+      "level": 3
+    },
+    {
+      "id": "x-18",
+      "type": "expression",
+      "q": "(402 − 128) × 2 − (96 + 88) : 4",
+      "level": 3
+    }
+  ]
+}

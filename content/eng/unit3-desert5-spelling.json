@@ -1,0 +1,94 @@
+{
+  "id": "eng/unit3-desert5-spelling",
+  "subject": "eng",
+  "title": "Unit 3.1: порівнюю пустелі",
+  "set": "Unit 3",
+  "exercises": [
+    {
+      "id": "c-dry",
+      "type": "choice",
+      "q": "Обери правильне слово",
+      "text": "dry → the ___",
+      "options": ["driest", "dryest", "most dry"],
+      "answer": 0,
+      "hint": "dry закінчується на y, як happy.",
+      "explain": "dry → the driest: y → i + est, як happy → the happiest."
+    },
+    {
+      "id": "c-sandy",
+      "type": "choice",
+      "q": "Обери правильне слово",
+      "text": "sandy → ___",
+      "options": ["sandier", "sandyer", "more sandy"],
+      "answer": 0,
+      "hint": "Слово на y. Згадай happy → happier.",
+      "explain": "sandy → sandier: y → i + er."
+    },
+    {
+      "id": "c-icy",
+      "type": "choice",
+      "q": "Обери правильне слово",
+      "text": "icy → the ___",
+      "options": ["iciest", "icyest", "most icy"],
+      "answer": 0,
+      "hint": "Слово на y. Згадай happy → the happiest.",
+      "explain": "icy → the iciest: y → i + est."
+    },
+    {
+      "id": "c-large",
+      "type": "choice",
+      "q": "Обери правильне слово",
+      "text": "large → the ___",
+      "options": ["largest", "largeest", "most large"],
+      "answer": 0,
+      "hint": "Слово вже закінчується на e. Скільки букв ще треба додати?",
+      "explain": "large → the largest: слово на e, додаємо лише st."
+    },
+    {
+      "id": "c-different",
+      "type": "choice",
+      "q": "Обери правильне слово",
+      "text": "different → ___",
+      "options": ["more different", "differenter"],
+      "answer": 0,
+      "hint": "Поплескай склади. Якщо їх три й більше — закінчення не додаємо.",
+      "explain": "dif-fer-ent — три склади, тому more different."
+    },
+    {
+      "id": "s-antarctica",
+      "type": "choice",
+      "q": "Встав пропущене слово",
+      "text": "Antarctica is ___ desert in the world.",
+      "options": ["the largest", "larger", "the most large"],
+      "answer": 0,
+      "hint": "in the world — з усіх у світі. Що ставимо перед словом?",
+      "explain": "Найбільша з усіх: the + large + st = the largest."
+    },
+    {
+      "id": "s-sahara",
+      "type": "choice",
+      "q": "Встав пропущене слово",
+      "text": "The Sahara is ___ than the Gobi.",
+      "options": ["hotter", "the hottest", "hoter"],
+      "answer": 0,
+      "hint": "than — порівнюємо дві пустелі. Що відбувається з t у hot?",
+      "explain": "Порівнюємо двох: hot → hotter (подвоюємо t)."
+    },
+    {
+      "id": "b-antarctica",
+      "type": "build",
+      "prompt": "Антарктида — найбільша пустеля у світі.",
+      "answer": "Antarctica is the largest desert in the world",
+      "extra": ["larger", "than"],
+      "hint": "Найбільша з усіх: the + слово з -st."
+    },
+    {
+      "id": "b-sahara",
+      "type": "build",
+      "prompt": "Сахара спекотніша за Гобі.",
+      "answer": "The Sahara is hotter than the Gobi",
+      "extra": ["hottest"],
+      "hint": "Порівнюємо дві пустелі: слово з -er і than."
+    }
+  ]
+}
